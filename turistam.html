@@ -54,4 +54,21 @@ gtag('config', 'G-H5FT44LP4G');
 <a class="btn" href="https://wa.me/995598699990" target="_blank" rel="noopener">Забронировать в WhatsApp</a>
 <a class="btn" href="https://glovoapp.com/ru/ge/tbilisi/stores/khanuma-tbi" target="_blank" rel="noopener">Заказать в Glovo</a>
 <p>Телефон: <a href="tel:+995598699990">+995 598 69 99 90</a> · Почта: <a href="mailto:khanuma2020@gmail.com">khanuma2020@gmail.com</a></p></div>
-</main></body></html>
+</main>
+<script>
+/* Цели аналитики: клик по телефону, переход в бронь */
+(function(){
+  function send(name){
+    try{ if(window.gtag) gtag('event', name, {transport_type:'beacon'}); }catch(e){}
+    try{ if(window.ym) ym(114960400, 'reachGoal', name); }catch(e){}
+  }
+  document.addEventListener('click', function(ev){
+    var a = ev.target && ev.target.closest ? ev.target.closest('a') : null;
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    if(href.indexOf('tel:') === 0) send('phone_click');
+    else if(href.indexOf('wa.me') >= 0) send('booking_click');
+  }, true);
+})();
+</script>
+</body></html>
