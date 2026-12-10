@@ -951,7 +951,7 @@ document.querySelectorAll('.mtab').forEach(function(b){
 
   function setLang(lang){
     if (LANGS.indexOf(lang) < 0) return;
-    try { localStorage.setItem('khanuma_lang', lang); } catch(e){}
+    /* язык задаётся адресом страницы */
     if (BASE[lang] || X[lang]) { paint(lang); return; }
     fetch('/i18n/' + lang + '.json', {cache:'force-cache'})
       .then(function(r){ return r.json(); })
@@ -982,8 +982,7 @@ document.querySelectorAll('.mtab').forEach(function(b){
     if (box && !box.hasAttribute('hidden')) { box.setAttribute('hidden',''); if (more) more.setAttribute('aria-expanded','false'); } }
   addEventListener('keydown', function(e){ if (e.key === 'Escape') closeMore(); });
 
-  var saved = null;
-  try { saved = localStorage.getItem('khanuma_lang'); } catch(e){}
+  var saved = null; /* язык берём из адреса */
   var fromUrl = (location.pathname.match(/^\/([a-z]{2})\//)||[])[1] || (location.search.match(/[?&]lang=([a-z]{2})/) || [])[1];
   if (fromUrl && LANGS.indexOf(fromUrl) < 0) fromUrl = null;
   var start = fromUrl || saved || detect();
@@ -991,7 +990,7 @@ document.querySelectorAll('.mtab').forEach(function(b){
     var c = document.querySelector('link[rel=canonical]');
     if (c) c.setAttribute('href', 'https://khanuma.ge/' + (fromUrl==='ru'?'':fromUrl+'/'));
   }
-  if (start && start !== 'ru') setLang(start); else if (!saved) { try { localStorage.setItem('khanuma_lang','ru'); } catch(e){} }
+  if (start && start !== 'ru') setLang(start); 
 })();
 </script>
 <script>
