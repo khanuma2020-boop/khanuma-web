@@ -3,37 +3,321 @@
   <url>
     <loc>https://khanuma.ge/</loc>
     <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
     <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
   </url>
   <url>
     <loc>https://khanuma.ge/ka/</loc>
     <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
     <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
   </url>
   <url>
     <loc>https://khanuma.ge/en/</loc>
     <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
     <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/tr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/hy/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/az/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/he/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/ar/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/fa/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/uk/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/de/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/fr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/pl/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/es/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/it/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
   </url>
   <url>
     <loc>https://khanuma.ge/turistam.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://khanuma.ge/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hy" href="https://khanuma.ge/hy/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://khanuma.ge/az/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://khanuma.ge/he/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khanuma.ge/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://khanuma.ge/fa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://khanuma.ge/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://khanuma.ge/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://khanuma.ge/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://khanuma.ge/pl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://khanuma.ge/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
   </url>
 </urlset>
