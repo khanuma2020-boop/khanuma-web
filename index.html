@@ -1053,20 +1053,15 @@ document.querySelectorAll('.mtab').forEach(function(b){
     if(note) parts.push(L[6]+': '+note);
     parts.push(L[7]);
     var url='https://wa.me/995598699990?text='+encodeURIComponent(parts.join('\n'));
-    var w=window.open(url,'_blank','noopener');
-    if(!w) location.href=url;
-    // Заявка уходит в CRM ресторана (приёмник на этом же домене) и одновременно в WhatsApp:
-    // гость получает канал подтверждения, а заявка остаётся у владельца, даже если сообщение не отправят.
+    // Заявка уходит обычной навигацией: приёмник на этом же домене сохраняет её и сразу
+    // перенаправляет в WhatsApp. Так заявка доходит даже там, где запросы из страницы блокируют.
     var st=document.getElementById('bfok'), go=document.getElementById('bgo');
     st.className='bf-hint'; st.hidden=false; st.textContent='Отправляем заявку в ресторан\u2026';
     go.disabled=true;
-    var done=function(txt,bad){ st.className=bad?'bf-err':'bf-hint'; st.hidden=false; st.textContent=txt; go.disabled=false; };
-    try{
-      fetch('/api/booking',{method:'POST',headers:{'content-type':'application/json'},keepalive:true,
-        body:JSON.stringify({name:n,phone:p,msg:msg,date:d,time:tm,guests:+g,note:note})})
-        .then(function(r){ return r.ok?done('Заявка уже в CRM ресторана. Отправьте сообщение в WhatsApp, чтобы получить подтверждение брони.'):done('Заявка не ушла в CRM: отправьте сообщение в WhatsApp, и мы внесём бронь вручную.',true); })
-        .catch(function(){ done('Заявка не ушла в CRM: отправьте сообщение в WhatsApp, и мы внесём бронь вручную.',true); });
-    }catch(e){ done('Заявка не ушла в CRM: отправьте сообщение в WhatsApp, и мы внесём бронь вручную.',true); }
+    var qs=['name='+encodeURIComponent(n),'phone='+encodeURIComponent(p),'msg='+encodeURIComponent(msg),
+            'date='+encodeURIComponent(d),'time='+encodeURIComponent(tm),'guests='+encodeURIComponent(g),
+            'note='+encodeURIComponent(note),'wa='+encodeURIComponent(url)].join('&');
+    location.href='/api/booking/submit?'+qs;
   });
 })();
 </script>
