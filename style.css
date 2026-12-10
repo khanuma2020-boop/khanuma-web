@@ -433,3 +433,12 @@ html.mmenu-open{overflow:hidden}
   .bbar-go{background:var(--gold);border-color:var(--gold);color:#1b1b1b}
   body{padding-bottom:72px}
 }
+
+/* Грузинский (мхедрули) не имеет регистра: uppercase переводит буквы в асомтаврули,
+   глифов для которых в шрифте нет — вместо подписи выходят пустые квадраты. */
+html[lang="ka"] .brand .lat,
+html[lang="ka"] .hero-text .lat,
+html[lang="ka"] .ftr-card .lab,
+html[lang="ka"] h2 .eb,
+html[lang="ka"] .bf-f>span,
+html[lang="ka"] .revtrl{text-transform:none;letter-spacing:.05em}
