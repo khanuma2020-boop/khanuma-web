@@ -651,6 +651,12 @@ gtag('config', 'G-H5FT44LP4G');
       <p class="bf-err" id="bferr" hidden>Заполните дату, имя и телефон или мессенджер — без них бронь не подтвердить.</p>
       <button class="btn bf-go" type="button" id="bgo">Отправить заявку</button>
       <p class="bf-hint" id="bfok">Заявка сразу попадает в ресторан. WhatsApp откроется с готовым сообщением — отправьте его, чтобы получить подтверждение брони.</p>
+      <div class="bf-done" id="bfdone" hidden>
+        <p class="bf-done-t" id="bdtitle">Заявка принята</p>
+        <p class="bf-done-l" id="bdlead">Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.</p>
+        <div class="bf-done-rows" id="bdrows"></div>
+        <a class="btn bf-wa" id="bdwa" href="https://wa.me/995598699990" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1034,6 +1040,65 @@ document.querySelectorAll('.mtab').forEach(function(b){
   var W={ru:['Заявка на бронь столика','Дата','Время','Гостей','Имя','Телефон','Пожелания','С сайта khanuma.ge','Мессенджер'],
          ka:['მაგიდის ჯავშნის მოთხოვნა','თარიღი','დრო','სტუმრები','სახელი','ტელეფონი','სურვილები','საიტიდან khanuma.ge','მესენჯერი'],
          en:['Table booking request','Date','Time','Guests','Name','Phone','Requests','From khanuma.ge','Messenger']};
+  var RS={
+    ru:{'Заявка принята':'Заявка принята',
+        'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.':'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.',
+        'Написать в WhatsApp':'Написать в WhatsApp',
+        'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.':'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.'},
+    ka:{'Заявка принята':'მოთხოვნა მიღებულია',
+        'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.':'მოთხოვნა მივიღეთ. რესტორანი ჯავშანს WhatsApp-ში დაგიდასტურებთ დღის განმავლობაში.',
+        'Написать в WhatsApp':'მოგვწერეთ WhatsApp-ში',
+        'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.':'მოთხოვნა ვერ გაიგზავნა. სცადეთ ხელახლა ან მოგვწერეთ WhatsApp-ში.'},
+    en:{'Заявка принята':'Request received',
+        'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.':'We have your request. The restaurant will confirm the booking on WhatsApp during the day.',
+        'Написать в WhatsApp':'Message us on WhatsApp',
+        'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.':'The request did not go through. Try again or message us on WhatsApp.'}
+  };
+  var XS=null;
+  (function(){
+    var l=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    if(RS[l]) return;
+    fetch('i18n/'+l+'.json',{cache:'force-cache'}).then(function(r){ return r.json(); })
+      .then(function(j){ XS=j; }).catch(function(){});
+  })();
+  function tr1(t){
+    var l=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    if(RS[l] && RS[l][t]) return RS[l][t];
+    if(XS && XS[t]) return XS[t];
+    return RS.en[t]||t;
+  }
+  function lab(t){
+    var l=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    var i={'Дата':1,'Время':2,'Гостей':3,'Имя':4,'Телефон':5,'Пожелания':6}[t];
+    if(W[l] && i) return W[l][i];
+    if(XS && XS[t]) return XS[t];
+    return t;
+  }
+  function showFail(){
+    var st=document.getElementById('bfok'), go=document.getElementById('bgo');
+    st.className='bf-err'; st.hidden=false;
+    st.textContent=tr1('Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.');
+    go.disabled=false;
+  }
+  function showDone(n,d,tm,g,url){
+    var t=document.getElementById('bdtitle'), l=document.getElementById('bdlead'),
+        box=document.getElementById('bdrows'), wa=document.getElementById('bdwa');
+    t.textContent=tr1('Заявка принята');
+    l.textContent=tr1('Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.');
+    var rows=[['Дата',d.split('-').reverse().join('.')],['Время',tm],['Гостей',g],['Имя',n]];
+    box.innerHTML='';
+    for(var k=0;k<rows.length;k++){
+      var r=document.createElement('div'); r.className='bf-done-row';
+      var a=document.createElement('span'); a.className='bf-done-k'; a.textContent=lab(rows[k][0]);
+      var b=document.createElement('span'); b.className='bf-done-v'; b.textContent=String(rows[k][1]);
+      r.appendChild(a); r.appendChild(b); box.appendChild(r);
+    }
+    wa.textContent=tr1('Написать в WhatsApp'); wa.href=url;
+    document.getElementById('bfok').hidden=true;
+    f.classList.add('is-done');
+    document.getElementById('bfdone').hidden=false;
+    if(window.khTrack) window.khTrack('booking_done');
+  }
   document.getElementById('bgo').addEventListener('click', function(){
     var d=date.value, tm=sel.value, g=document.getElementById('bguests').value,
         n=document.getElementById('bname').value.trim(),
@@ -1050,16 +1115,23 @@ document.querySelectorAll('.mtab').forEach(function(b){
     if(note) parts.push(L[6]+': '+note);
     parts.push(L[7]);
     var url='https://wa.me/995598699990?text='+encodeURIComponent(parts.join('\n'));
-    // Заявка уходит обычной навигацией: приёмник на этом же домене сохраняет её и сразу
-    // перенаправляет в WhatsApp. Так заявка доходит даже там, где запросы из страницы блокируют.
     var st=document.getElementById('bfok'), go=document.getElementById('bgo');
     st.className='bf-hint'; st.hidden=false; st.textContent='Отправляем заявку в ресторан\u2026';
     go.disabled=true;
     var qs=['name='+encodeURIComponent(n),'phone='+encodeURIComponent(p),'msg='+encodeURIComponent(msg),
             'date='+encodeURIComponent(d),'time='+encodeURIComponent(tm),'guests='+encodeURIComponent(g),
             'note='+encodeURIComponent(note),'wa='+encodeURIComponent(url)].join('&');
-    var goTo=function(){ location.href='/api/booking/submit?'+qs; };
-    if(window.khTrack) window.khTrack('booking_send', goTo); else goTo();
+    // Заявка уходит запросом с этой же страницы: приёмник на своём домене сохраняет её и отвечает.
+    // Гость остаётся на сайте и видит квитанцию. Если сеть не ответила вовсе — прежний путь
+    // обычной навигацией, чтобы заявка не потерялась.
+    var answered=false;
+    var submit=function(){
+      fetch('/api/booking/submit',{method:'POST',headers:{'content-type':'application/json'},
+        body:JSON.stringify({name:n,phone:p,msg:msg,date:d,time:tm,guests:g,note:note,wa:url})})
+        .then(function(r){ answered=true; if(r.ok) showDone(n,d,tm,g,url); else showFail(); })
+        .catch(function(){ if(answered) return; location.href='/api/booking/submit?'+qs; });
+    };
+    if(window.khTrack) window.khTrack('booking_send', submit); else submit();
   });
 })();
 </script>
