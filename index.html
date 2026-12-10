@@ -652,8 +652,8 @@ gtag('config', 'G-H5FT44LP4G');
       <p class="bf-hint">Если ваш номер не грузинский — укажите код страны. Можно написать нам в WhatsApp или в Telegram.</p>
       <label class="bf-f"><span>Пожелания</span><textarea id="bnote" name="note" rows="2"></textarea></label>
       <p class="bf-err" id="bferr" hidden>Заполните дату, имя и телефон или мессенджер — без них бронь не подтвердить.</p>
-      <button class="btn bf-go" type="button" id="bgo">Отправить заявку в WhatsApp</button>
-      <p class="bf-hint">Откроется WhatsApp с готовым сообщением — останется нажать «Отправить». Бронь подтверждает ресторан.</p>
+      <button class="btn bf-go" type="button" id="bgo">Отправить заявку</button>
+      <p class="bf-hint">Заявка сразу попадает в ресторан. WhatsApp откроется с готовым сообщением — отправьте его, чтобы получить подтверждение брони.</p>
     </div>
   </div>
 </section>
@@ -1047,6 +1047,12 @@ document.querySelectorAll('.mtab').forEach(function(b){
     if(!d || !(g>0) || n.length<2 || ((p.match(/[0-9]/g)||[]).length<9 && !msg)){
       err.hidden=false; f.classList.add('is-err'); return; }
     err.hidden=true; f.classList.remove('is-err');
+    // Заявка уходит в CRM ресторана (Cloudflare Worker на этом же домене) и одновременно в WhatsApp:
+    // гость получает канал подтверждения, а заявка остаётся у владельца, даже если сообщение не отправят.
+    try{
+      fetch('/api/booking',{method:'POST',headers:{'content-type':'application/json'},keepalive:true,
+        body:JSON.stringify({name:n,phone:p,msg:msg,date:d,time:tm,guests:+g,note:note})}).catch(function(){});
+    }catch(e){}
     var L=W[(document.documentElement.getAttribute('lang')||'ru').slice(0,2)]||W.ru;
     var parts=[L[0], L[1]+': '+d.split('-').reverse().join('.'), L[2]+': '+tm, L[3]+': '+g, L[4]+': '+n, L[5]+': '+(p||'—')];
     if(msg) parts.push(L[8]+': '+msg);
