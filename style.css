@@ -448,3 +448,15 @@ html[lang="ka"] .revtrl{text-transform:none;letter-spacing:.05em}
 .lcode{margin-left:auto;font-size:11px;letter-spacing:.06em;color:var(--muted)}
 .mmenu .langlist{position:static;margin-top:10px;width:auto}
 @media (max-width:360px){.langlist{grid-template-columns:1fr}}
+
+/* Полоса «Блюда Khanuma» в разделе меню */
+.dish-gal{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 26px}
+.dish-gal .dcell{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--surface);
+  border:1px solid var(--rule)}
+.dish-gal img{display:block;width:100%;height:190px;object-fit:cover}
+.dish-gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:12.5px;line-height:1.25;
+  color:#fff;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0))}
+@media (max-width:900px){.dish-gal{grid-template-columns:repeat(2,1fr)}.dish-gal img{height:150px}
+  .dish-gal .dcell:first-child{grid-column:1/-1}.dish-gal .dcell:first-child img{height:220px}}
+@media (max-width:420px){.dish-gal img{height:132px}.dish-gal .dcell:first-child img{height:190px}
+  .dish-gal figcaption{font-size:11.5px;padding:18px 8px 6px}}
