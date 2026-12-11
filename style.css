@@ -453,3 +453,17 @@ html[lang="ka"] .revtrl{text-transform:none;letter-spacing:.05em}
 .menu-photo img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}
 .menu-photo figcaption{margin-top:8px;text-align:center;color:var(--muted);font-size:13px}
 @media (max-width:420px){.menu-photo{margin:18px auto 22px}}
+
+/* Блок «Доставка» — по замечанию фотографа: отдельным блоком, кнопки с иконками */
+.deliv{margin-top:16px;padding:16px 18px;border:1px solid var(--rule);border-radius:16px;background:var(--surface)}
+.deliv-h{font-size:12px;letter-spacing:.12em;color:var(--muted);margin-bottom:6px}
+.deliv-p{margin:0 0 12px;font-size:15px;line-height:1.5;color:var(--ink)}
+.deliv-btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn-ico{gap:9px;padding:0 20px}
+.dico{flex:0 0 auto}
+html[lang="he"] .deliv,html[lang="ar"] .deliv,html[lang="fa"] .deliv{direction:rtl}
+
+/* Языковой список на телефоне: не уезжает за левый край экрана */
+@media (max-width:640px){
+  .hdr .lang .langlist{position:fixed;left:10px;right:10px;top:64px;width:auto;max-height:calc(100dvh - 84px)}
+}
