@@ -49,6 +49,28 @@ document.documentElement.setAttribute("data-theme",t);})();</script>
 <link rel="alternate" hreflang="ka" href="https://khanuma.ge/?lang=ka">
 <link rel="alternate" hreflang="en" href="https://khanuma.ge/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://khanuma.ge/">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114960400', 'ym');
+
+    ym(114960400, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114960400" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H5FT44LP4G"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-H5FT44LP4G');
+</script>
+<!-- /Google Analytics -->
 </head>
 <body>
 
@@ -1150,6 +1172,26 @@ document.querySelectorAll('.mtab').forEach(function(b){
   });
   el.addEventListener('click', function(e){
     if(moved){ e.preventDefault(); e.stopPropagation(); }
+  }, true);
+})();
+</script>
+<script>
+/* Цели аналитики: клик по телефону, переход в бронь, отправка формы брони */
+(function(){
+  function send(name, cb){
+    var done=false;
+    function fin(){ if(!done){ done=true; if(cb) cb(); } }
+    try{ if(window.gtag) gtag('event', name, {event_callback: fin, transport_type:'beacon'}); }catch(e){}
+    try{ if(window.ym) ym(114960400, 'reachGoal', name, {}, fin); }catch(e){}
+    setTimeout(fin, 400);
+  }
+  window.khTrack = send;
+  document.addEventListener('click', function(ev){
+    var a = ev.target && ev.target.closest ? ev.target.closest('a') : null;
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    if(href.indexOf('tel:') === 0) send('phone_click');
+    else if(href.indexOf('#book') === 0 || href.indexOf('wa.me') >= 0) send('booking_click');
   }, true);
 })();
 </script>
