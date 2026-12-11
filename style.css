@@ -260,15 +260,6 @@ html[data-theme="light"] .lk-d{display:none}
 .bf-go{width:100%;border:0;cursor:pointer}
 .bf-hint{color:var(--muted);font-size:14px;line-height:1.45;margin:10px 0 0}
 .bookform.is-err{border-color:var(--accent)}
-.bookform.is-done>.bf-row,.bookform.is-done>.bf-f,.bookform.is-done>.bf-hint,.bookform.is-done>.bf-err,.bookform.is-done>.bf-go{display:none}
-.bf-done-t{font-size:22px;line-height:1.2;margin:0 0 8px;color:var(--ink)}
-.bf-done-l{color:var(--muted);font-size:15px;line-height:1.5;margin:0 0 14px}
-.bf-done-rows{border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:10px 14px;margin:0 0 16px}
-.bf-done-row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;font-size:16px;color:var(--ink)}
-.bf-done-row+.bf-done-row{border-top:1px solid var(--rule)}
-.bf-done-k{color:var(--muted);font-size:13px;letter-spacing:.02em}
-.bf-done-v{font-weight:600;text-align:right}
-.bf-wa{display:block;width:100%;text-align:center;box-sizing:border-box}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
 .btn-ghost:hover{background:var(--surface)}
@@ -402,7 +393,7 @@ html.mmenu-open{overflow:hidden}
 #dm.on{display:flex}
 #dm .dmcard{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
   width:min(920px,100%);max-height:88vh;overflow:auto;border-radius:18px;background:var(--card,#1B1611);
-  color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6);touch-action:pan-y;cursor:grab}
+  color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6)}
 #dm .dmphoto{width:100%;height:100%;max-height:88vh;object-fit:cover;display:block}
 #dm .dmbody{padding:28px 26px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
 #dm .dmname{display:flex;flex-direction:column;gap:3px}
@@ -423,16 +414,6 @@ html.mmenu-open{overflow:hidden}
 
 .mrow:not(.has-photo){padding-left:68px}
 @media (max-width:520px){.mrow:not(.has-photo){padding-left:60px}}
-
-/* Нижняя панель брони на телефоне */
-.bbar{display:none}
-@media (max-width:760px){
-  .bbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:var(--hdr);border-top:1px solid var(--rule);backdrop-filter:blur(10px)}
-  .bbar-b{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 10px;border-radius:12px;border:1px solid var(--rule);font-weight:600;font-size:14.5px;line-height:1.1;white-space:nowrap;text-decoration:none;color:inherit}
-  .bbar-go{flex:1.25}
-  .bbar-go{background:var(--gold);border-color:var(--gold);color:#1b1b1b}
-  body{padding-bottom:72px}
-}
 
 /* Грузинский (мхедрули) не имеет регистра: uppercase переводит буквы в асомтаврули,
    глифов для которых в шрифте нет — вместо подписи выходят пустые квадраты. */

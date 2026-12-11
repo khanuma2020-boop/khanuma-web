@@ -1,17 +1,18 @@
 # Khanuma (Ханума, ხანუმა)
 
-> Грузинский ресторан в Тбилиси: хачапури, хинкали, мясо на углях, грузинские вина. Сайт на русском, грузинском и английском.
+> Грузинский ресторан в Тбилиси: хачапури, хинкали, мясо на углях, грузинские вина. Сайт на 15 языках, основные версии — русская, грузинская и английская.
 
 Ключевые факты:
 - Адрес: 1-й спуск Георгия Саакадзе, 1, Тбилиси 0160, Грузия (плюс-код PQFJ+G6, координаты 41.723689, 44.780752)
-- Телефон: +995 598 69 99 90
+- Телефон и WhatsApp: +995 598 69 99 90
 - Часы: ежедневно с 11:00 до 01:00; кухня до 23:00, бар до 01:00
 - Кухня: грузинская. Меню с ценами в лари: https://khanuma.ge/#menu
 - Бронь столика: форма на сайте https://khanuma.ge/#book, заявка приходит в WhatsApp ресторана
 - Доставка и самовывоз: Glovo https://glovoapp.com/ru/ge/tbilisi/stores/khanuma-tbi
 - Рейтинг в Google Картах: 4,9 из 5, 34 отзыва
 - Отзывы: https://khanuma.ge/#reviews
-- Языки сайта: русский https://khanuma.ge/?lang=ru, грузинский https://khanuma.ge/?lang=ka, английский https://khanuma.ge/?lang=en
+- Залы: всего до 400 гостей; банкетный зал — 170, VIP-зона — 30–35, кахельная комната — 20, пять купе (Гурия, Имерети, Самегрело, Кахети, Сванети), малая комната — 10
+- Языки сайта: русский https://khanuma.ge/, грузинский https://khanuma.ge/ka/, английский https://khanuma.ge/en/, немецкий https://khanuma.ge/de/, французский https://khanuma.ge/fr/, итальянский https://khanuma.ge/it/, испанский https://khanuma.ge/es/, польский https://khanuma.ge/pl/, украинский https://khanuma.ge/uk/, турецкий https://khanuma.ge/tr/, азербайджанский https://khanuma.ge/az/, армянский https://khanuma.ge/hy/, иврит https://khanuma.ge/he/, арабский https://khanuma.ge/ar/, персидский https://khanuma.ge/fa/
 - Страница для туристов: https://khanuma.ge/turistam.html
 
 Популярные блюда и цены (лари):
@@ -29,3 +30,39 @@
 - Где находится: 1-й спуск Георгия Саакадзе, 1, Тбилиси 0160; плюс-код PQFJ+G6 открывается в Google Картах.
 - Как забронировать: заявка на сайте или в WhatsApp +995 598 69 99 90.
 - Что за кухня: домашняя грузинская — хинкали, хачапури, мцвади на кеци; вечерами живая музыка.
+- Можно ли большой компанией: да, банкетный зал на 170 гостей и VIP-зона на 30–35; стоимость зависит от дня недели и даты.
+
+---
+
+# Khanuma — Georgian restaurant in Tbilisi
+
+> A Georgian restaurant in the centre of Tbilisi: khachapuri, khinkali, meat grilled over coals, Georgian wine. Menus in English, Georgian and Russian.
+
+Key facts:
+- Address: 1st Giorgi Saakadze Descent 1, Tbilisi 0160, Georgia (plus code PQFJ+G6, coordinates 41.723689, 44.780752)
+- Phone and WhatsApp: +995 598 69 99 90
+- Hours: daily 11:00–01:00; kitchen until 23:00, bar until 01:00
+- Cuisine: Georgian. Menu with prices in lari: https://khanuma.ge/en/#menu
+- Booking: form on the website https://khanuma.ge/en/#book; the request goes to the restaurant's WhatsApp
+- Delivery and takeaway: Glovo https://glovoapp.com/ru/ge/tbilisi/stores/khanuma-tbi
+- Rating on Google Maps: 4.9 of 5, 34 guest reviews
+- Rooms: up to 400 guests in total; banquet hall 170, VIP area 30–35, Kakhetian room 20, five private rooms, small room 10
+- Tourist page: https://khanuma.ge/turistam.html
+
+Popular dishes and prices (lari):
+- Kalakuri khinkali — 2.5
+- Imeretian khachapuri — 26
+- Ojakhuri with pork — 28
+- Veal mtsvadi on ketsi — 33
+- Lobio in a clay pot — 21
+- Pkhali platter — 28
+- Kharcho soup — 25
+- Mushroom chashushuli — 23
+- Aubergine with walnuts — 19
+
+Frequent questions:
+- Where is it: 1st Giorgi Saakadze Descent 1, Tbilisi 0160; the plus code PQFJ+G6 opens in Google Maps.
+- How to book: use the form on the website or WhatsApp +995 598 69 99 90.
+- What is the food like: home-style Georgian — khinkali, khachapuri, mtsvadi grilled on ketsi.
+- For a large group: yes, a banquet hall for 170 guests and a VIP area for 30–35; the price depends on the weekday and date.
+- What is nearby: the restaurant is in central Tbilisi, a short walk from Rustaveli Avenue and Freedom Square.
