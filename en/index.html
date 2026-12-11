@@ -58,7 +58,7 @@
 <script>(function(){var k="khanuma_theme",t=null;try{t=localStorage.getItem(k);}catch(e){}
 if(t!=="dark"&&t!=="light"){t="dark";}
 document.documentElement.setAttribute("data-theme",t);})();</script>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=20261212a">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "@id": "https://khanuma.ge/#restaurant", "name": "Khanuma", "alternateName": ["Ханума", "ხანუმა", "Khanuma Restaurant"], "url": "https://khanuma.ge/", "image": "https://khanuma.ge/img/og.png", "telephone": "+995 598 69 99 90", "servesCuisine": "Georgian", "address": {"@type": "PostalAddress", "streetAddress": "გიორგი სააკაძის დაღმართი 1", "addressLocality": "Тбилиси", "postalCode": "0160", "addressCountry": "GE"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.723689, "longitude": 44.780752}, "hasMap": "https://www.google.com/maps/place/khanuma/@41.723689,44.780752,17z/data=!3m1!4b1!4m6!3m5!1s0x404473000438ee29:0x4cbdd182f70c390d!8m2!3d41.723689!4d44.780752!16s%2Fg%2F11zcnmcsxj", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "01:00", "description": "Ресторан с 11:00, кухня до 23:00, бар до 01:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "34", "bestRating": "5"}, "acceptsReservations": "https://khanuma.ge/#book", "hasMenu": "https://khanuma.ge/#menu", "potentialAction": [{"@type": "ReserveAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://khanuma.ge/#book", "inLanguage": "ru", "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]}}, {"@type": "OrderAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://glovoapp.com/ru/ge/tbilisi/stores/khanuma-tbi", "inLanguage": "ru", "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]}}], "sameAs": ["https://www.google.com/maps/place/khanuma/@41.723689,44.780752,17z/data=!3m1!4b1!4m6!3m5!1s0x404473000438ee29:0x4cbdd182f70c390d!8m2!3d41.723689!4d44.780752!16s%2Fg%2F11zcnmcsxj", "https://www.instagram.com/khanuma_restaurant/", "https://www.facebook.com/khanumarestaurant"], "areaServed": {"@type": "City", "name": "Тбилиси"}, "knowsLanguage": ["ru", "ka", "en"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится ресторан Khanuma?", "acceptedAnswer": {"@type": "Answer", "text": "1-й спуск Георгия Саакадзе, 1, Тбилиси 0160. Плюс-код PQFJ+G6 — по нему ресторан открывается в Google Картах."}}, {"@type": "Question", "name": "Как забронировать столик?", "acceptedAnswer": {"@type": "Answer", "text": "Оставьте заявку в форме на этой странице — она придёт в WhatsApp ресторана. Или позвоните по номеру +995 598 69 99 90."}}, {"@type": "Question", "name": "До какого часа вы работаете?", "acceptedAnswer": {"@type": "Answer", "text": "Ресторан открывается в 11:00, кухня работает до 23:00, бар — до 01:00."}}, {"@type": "Question", "name": "Можно заказать еду домой?", "acceptedAnswer": {"@type": "Answer", "text": "Да, доставка и самовывоз через Glovo — страница ресторана в Glovo."}}, {"@type": "Question", "name": "Какая у вас кухня?", "acceptedAnswer": {"@type": "Answer", "text": "Грузинская: хачапури, хинкали, мясо на углях, овощи на гриле. Полное меню с ценами — на этой странице, цены в лари."}}]}</script>
 <style>html[lang="en"] .mge,html[lang="en"] .sge{display:none!important}</style>
@@ -643,9 +643,15 @@ document.documentElement.setAttribute("data-theme",t);})();</script>
       <p class="bf-hint">Если ваш номер не грузинский — укажите код страны. Можно написать нам в WhatsApp или в Telegram.</p>
       <label class="bf-f"><span>Пожелания</span><textarea id="bnote" name="note" rows="2"></textarea></label>
       <p class="bf-err" id="bferr" hidden>Заполните дату, имя и телефон или мессенджер — без них бронь не подтвердить.</p>
-      <button class="btn bf-go" type="button" id="bgo">Отправить заявку в WhatsApp</button>
-      <p class="bf-hint">Откроется WhatsApp с готовым сообщением — останется нажать «Отправить». Бронь подтверждает ресторан.</p>
-    </div>
+      <button class="btn bf-go" type="button" id="bgo">Отправить заявку</button>
+      <p class="bf-hint" id="bfok">Заявка сразу попадает в ресторан. Мы подтвердим бронь в WhatsApp в течение дня.</p>
+      <div class="bf-done" id="bfdone" hidden>
+        <p class="bf-done-t" id="bdtitle">Заявка принята</p>
+        <p class="bf-done-l" id="bdlead">Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.</p>
+        <div class="bf-done-rows" id="bdrows"></div>
+        <a class="btn bf-wa" id="bdwa" href="https://wa.me/995598699990" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      </div>
+    </div>    </div>
   </div>
 </section>
 
@@ -1008,6 +1014,65 @@ document.querySelectorAll('.mtab').forEach(function(b){
   var W={ru:['Заявка на бронь столика','Дата','Время','Гостей','Имя','Телефон','Пожелания','С сайта khanuma.ge','Мессенджер'],
          ka:['მაგიდის ჯავშნის მოთხოვნა','თარიღი','დრო','სტუმრები','სახელი','ტელეფონი','სურვილები','საიტიდან khanuma.ge','მესენჯერი'],
          en:['Table booking request','Date','Time','Guests','Name','Phone','Requests','From khanuma.ge','Messenger']};
+  var RS={
+    ru:{'Отправляем заявку в ресторан…':'Отправляем заявку в ресторан…','Заявка принята':'Заявка принята',
+        'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.':'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.',
+        'Написать в WhatsApp':'Написать в WhatsApp',
+        'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.':'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.'},
+    ka:{'Отправляем заявку в ресторан…':'მოთხოვნას რესტორანში ვაგზავნით…','Заявка принята':'მოთხოვნა მიღებულია',
+        'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.':'მოთხოვნა მივიღეთ. რესტორანი ჯავშანს WhatsApp-ში დაგიდასტურებთ დღის განმავლობაში.',
+        'Написать в WhatsApp':'მოგვწერეთ WhatsApp-ში',
+        'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.':'მოთხოვნა ვერ გაიგზავნა. სცადეთ ხელახლა ან მოგვწერეთ WhatsApp-ში.'},
+    en:{'Отправляем заявку в ресторан…':'Sending the request to the restaurant…','Заявка принята':'Request received',
+        'Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.':'We have your request. The restaurant will confirm the booking on WhatsApp during the day.',
+        'Написать в WhatsApp':'Message us on WhatsApp',
+        'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.':'The request did not go through. Try again or message us on WhatsApp.'}
+  };
+  var XS=null;
+  (function(){
+    var l=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    if(RS[l]) return;
+    fetch('/i18n/'+l+'.json',{cache:'force-cache'}).then(function(r){ return r.json(); })
+      .then(function(j){ XS=j; }).catch(function(){});
+  })();
+  function tr1(t){
+    var l=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    if(RS[l] && RS[l][t]) return RS[l][t];
+    if(XS && XS[t]) return XS[t];
+    return RS.en[t]||t;
+  }
+  function lab(t){
+    var l=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    var i={'Дата':1,'Время':2,'Гостей':3,'Имя':4,'Телефон':5,'Пожелания':6}[t];
+    if(W[l] && i) return W[l][i];
+    if(XS && XS[t]) return XS[t];
+    return t;
+  }
+  function showFail(){
+    var st=document.getElementById('bfok'), go=document.getElementById('bgo');
+    st.className='bf-err'; st.hidden=false;
+    st.textContent=tr1('Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в WhatsApp.');
+    go.disabled=false;
+  }
+  function showDone(n,d,tm,g,url){
+    var t=document.getElementById('bdtitle'), l=document.getElementById('bdlead'),
+        box=document.getElementById('bdrows'), wa=document.getElementById('bdwa');
+    t.textContent=tr1('Заявка принята');
+    l.textContent=tr1('Мы получили заявку. Ресторан подтвердит бронь в WhatsApp в течение дня.');
+    var rows=[['Дата',d.split('-').reverse().join('.')],['Время',tm],['Гостей',g],['Имя',n]];
+    box.innerHTML='';
+    for(var k=0;k<rows.length;k++){
+      var r=document.createElement('div'); r.className='bf-done-row';
+      var a=document.createElement('span'); a.className='bf-done-k'; a.textContent=lab(rows[k][0]);
+      var b=document.createElement('span'); b.className='bf-done-v'; b.textContent=String(rows[k][1]);
+      r.appendChild(a); r.appendChild(b); box.appendChild(r);
+    }
+    wa.textContent=tr1('Написать в WhatsApp'); wa.href=url;
+    document.getElementById('bfok').hidden=true;
+    f.classList.add('is-done');
+    document.getElementById('bfdone').hidden=false;
+    if(window.khTrack) window.khTrack('booking_done');
+  }
   document.getElementById('bgo').addEventListener('click', function(){
     var d=date.value, tm=sel.value, g=document.getElementById('bguests').value,
         n=document.getElementById('bname').value.trim(),
@@ -1018,14 +1083,30 @@ document.querySelectorAll('.mtab').forEach(function(b){
     if(!d || !(g>0) || n.length<2 || ((p.match(/[0-9]/g)||[]).length<9 && !msg)){
       err.hidden=false; f.classList.add('is-err'); return; }
     err.hidden=true; f.classList.remove('is-err');
-    var L=W[(document.documentElement.getAttribute('lang')||'ru').slice(0,2)]||W.ru;
-    var parts=[L[0], L[1]+': '+d.split('-').reverse().join('.'), L[2]+': '+tm, L[3]+': '+g, L[4]+': '+n, L[5]+': '+(p||'—')];
-    if(msg) parts.push(L[8]+': '+msg);
-    if(note) parts.push(L[6]+': '+note);
-    parts.push(L[7]);
+    var LG=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    function L(i){ return (W[LG]&&W[LG][i]) || (XS&&XS[W.ru[i]]) || W.ru[i]; }
+    var parts=[L(0), L(1)+': '+d.split('-').reverse().join('.'), L(2)+': '+tm, L(3)+': '+g, L(4)+': '+n, L(5)+': '+(p||'\u2014')];
+    if(msg) parts.push(L(8)+': '+msg);
+    if(note) parts.push(L(6)+': '+note);
+    parts.push(L(7));
     var url='https://wa.me/995598699990?text='+encodeURIComponent(parts.join('\n'));
-    var w=window.open(url,'_blank','noopener');
-    if(!w) location.href=url;
+    var st=document.getElementById('bfok'), go=document.getElementById('bgo');
+    st.className='bf-hint'; st.hidden=false; st.textContent=tr1('Отправляем заявку в ресторан\u2026');
+    go.disabled=true;
+    var qs=['name='+encodeURIComponent(n),'phone='+encodeURIComponent(p),'msg='+encodeURIComponent(msg),
+            'date='+encodeURIComponent(d),'time='+encodeURIComponent(tm),'guests='+encodeURIComponent(g),
+            'note='+encodeURIComponent(note),'wa='+encodeURIComponent(url)].join('&');
+    // Заявка уходит запросом с этой же страницы: приёмник на своём домене сохраняет её и отвечает.
+    // Гость остаётся на сайте и видит квитанцию. Если сеть не ответила вовсе — прежний путь
+    // обычной навигацией, чтобы заявка не потерялась.
+    var answered=false;
+    var submit=function(){
+      fetch('/api/booking/submit',{method:'POST',headers:{'content-type':'application/json'},
+        body:JSON.stringify({name:n,phone:p,msg:msg,date:d,time:tm,guests:g,note:note,wa:url})})
+        .then(function(r){ answered=true; if(r.ok) showDone(n,d,tm,g,url); else showFail(); })
+        .catch(function(){ if(answered) return; location.href='/api/booking/submit?'+qs; });
+    };
+    if(window.khTrack) window.khTrack('booking_send', submit); else submit();
   });
 })();
 </script>

@@ -423,3 +423,12 @@ html[lang="ka"] .ftr-card .lab,
 html[lang="ka"] h2 .eb,
 html[lang="ka"] .bf-f>span,
 html[lang="ka"] .revtrl{text-transform:none;letter-spacing:.05em}
+.bookform.is-done>.bf-row,.bookform.is-done>.bf-f,.bookform.is-done>.bf-hint,.bookform.is-done>.bf-err,.bookform.is-done>.bf-go{display:none}
+.bf-done-t{font-size:22px;line-height:1.2;margin:0 0 8px;color:var(--ink)}
+.bf-done-l{color:var(--muted);font-size:15px;line-height:1.5;margin:0 0 14px}
+.bf-done-rows{border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:10px 14px;margin:0 0 16px}
+.bf-done-row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;font-size:16px;color:var(--ink)}
+.bf-done-row+.bf-done-row{border-top:1px solid var(--rule)}
+.bf-done-k{color:var(--muted);font-size:13px;letter-spacing:.02em}
+.bf-done-v{font-weight:600;text-align:right}
+.bf-wa{display:block;width:100%;text-align:center;box-sizing:border-box}
