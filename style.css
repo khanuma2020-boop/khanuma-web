@@ -400,8 +400,8 @@ html.mmenu-open{overflow:hidden}
 #dm .dmname .mru{font-family:var(--display);font-size:clamp(20px,2.4vw,27px);line-height:1.15}
 #dm .dmname .mge{font-size:14px}
 #dm .dmdesc{margin:0;font-size:15px;line-height:1.5;color:var(--muted)}
-#dm .dmprice{margin-top:auto;display:flex;align-items:baseline;gap:8px;font-family:"Lari","Noto Serif Georgian",serif;font-size:26px}
-#dm .dmprice small{font-family:inherit;font-size:12px;letter-spacing:.04em;color:var(--muted)}
+#dm .dmprice{flex-wrap:nowrap;margin-top:auto;display:flex;align-items:baseline;gap:8px;font-family:"Lari","Noto Serif Georgian",serif;font-size:26px}
+#dm .dmprice small{white-space:nowrap;font-family:inherit;font-size:12px;letter-spacing:.04em;color:var(--muted)}
 #dm #dmx{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;border-radius:50%;cursor:pointer;
   background:rgba(0,0,0,.45);color:#F4EEE4;font-size:24px;line-height:1}
 #dm #dmx:hover{background:rgba(0,0,0,.65)}
@@ -449,14 +449,8 @@ html[lang="ka"] .revtrl{text-transform:none;letter-spacing:.05em}
 .mmenu .langlist{position:static;margin-top:10px;width:auto}
 @media (max-width:360px){.langlist{grid-template-columns:1fr}}
 
-/* Полоса «Блюда Khanuma» в разделе меню */
-.dish-gal{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 26px}
-.dish-gal .dcell{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--surface);
-  border:1px solid var(--rule)}
-.dish-gal img{display:block;width:100%;height:190px;object-fit:cover}
-.dish-gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:12.5px;line-height:1.25;
-  color:#fff;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0))}
-@media (max-width:900px){.dish-gal{grid-template-columns:repeat(2,1fr)}.dish-gal img{height:150px}
-  .dish-gal .dcell:first-child{grid-column:1/-1}.dish-gal .dcell:first-child img{height:220px}}
-@media (max-width:420px){.dish-gal img{height:132px}.dish-gal .dcell:first-child img{height:190px}
-  .dish-gal figcaption{font-size:11.5px;padding:18px 8px 6px}}
+/* Кадр меню в разделе «Меню» */
+.menu-photo{margin:22px auto 28px;max-width:620px}
+.menu-photo img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}
+.menu-photo figcaption{margin-top:8px;text-align:center;color:var(--muted);font-size:13px}
+@media (max-width:420px){.menu-photo{margin:18px auto 22px}}
