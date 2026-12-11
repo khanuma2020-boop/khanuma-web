@@ -992,7 +992,7 @@ document.querySelectorAll('.mtab').forEach(function(b){
     var bs = document.querySelectorAll('.lang .lcur');
     for (var j=0;j<bs.length;j++) bs[j].setAttribute('aria-expanded','false');
   }
-  addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLangs(); }); });
+  addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLangs(); });
 
   var fromUrl = (location.search.match(/[?&]lang=([a-z]{2})/) || [])[1];
   if (fromUrl && LANGS.indexOf(fromUrl) < 0) fromUrl = null;

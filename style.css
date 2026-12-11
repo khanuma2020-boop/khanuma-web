@@ -358,7 +358,7 @@ html.mmenu-open{overflow:hidden}
 @media(max-width:56.25em){
   .hdr-in{display:flex;justify-content:space-between;align-items:center;height:62px;gap:8px}
   .hdr .right{gap:2px}
-  .hdr-in .lang{display:none}
+  .hdr-in .lang{display:inline-flex}
   .brand{justify-self:auto}
   .burger{display:block}
 }
