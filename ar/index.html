@@ -1126,11 +1126,12 @@ document.querySelectorAll('.mtab').forEach(function(b){
     if(!d || !(g>0) || n.length<2 || ((p.match(/[0-9]/g)||[]).length<9 && !msg)){
       err.hidden=false; f.classList.add('is-err'); return; }
     err.hidden=true; f.classList.remove('is-err');
-    var L=W[(document.documentElement.getAttribute('lang')||'ru').slice(0,2)]||W.ru;
-    var parts=[L[0], L[1]+': '+d.split('-').reverse().join('.'), L[2]+': '+tm, L[3]+': '+g, L[4]+': '+n, L[5]+': '+(p||'\u2014')];
-    if(msg) parts.push(L[8]+': '+msg);
-    if(note) parts.push(L[6]+': '+note);
-    parts.push(L[7]);
+    var LG=(document.documentElement.getAttribute('lang')||'ru').slice(0,2);
+    function L(i){ return (W[LG]&&W[LG][i]) || (XS&&XS[W.ru[i]]) || W.ru[i]; }
+    var parts=[L(0), L(1)+': '+d.split('-').reverse().join('.'), L(2)+': '+tm, L(3)+': '+g, L(4)+': '+n, L(5)+': '+(p||'\u2014')];
+    if(msg) parts.push(L(8)+': '+msg);
+    if(note) parts.push(L(6)+': '+note);
+    parts.push(L(7));
     var url='https://wa.me/995598699990?text='+encodeURIComponent(parts.join('\n'));
     var st=document.getElementById('bfok'), go=document.getElementById('bgo');
     st.className='bf-hint'; st.hidden=false; st.textContent=tr1('Отправляем заявку в ресторан\u2026');
