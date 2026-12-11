@@ -700,15 +700,12 @@ document.querySelectorAll('.mtab').forEach(function(b){
     var v=f.querySelector('video');
     function play(){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); }
     function stop(){ v.pause(); }
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ e.isIntersecting?play():stop(); });
+    }, {threshold:0.3}).observe(f);
     if(hover){
       f.addEventListener('mouseenter', play);
-      f.addEventListener('mouseleave', stop);
       f.addEventListener('focusin', play);
-      f.addEventListener('focusout', stop);
-    } else {
-      new IntersectionObserver(function(es){
-        es.forEach(function(e){ e.isIntersecting?play():stop(); });
-      }, {threshold:0.6}).observe(f);
     }
   });
 })();
@@ -1169,12 +1166,5 @@ document.querySelectorAll('.mtab').forEach(function(b){
   }, true);
 })();
 </script>
-<script>(function(){var v=document.querySelector('video[data-autoplay-on-view]');
-if(!v||!('IntersectionObserver' in window))return;
-var io=new IntersectionObserver(function(es){es.forEach(function(e){
-  if(e.isIntersecting){ if(v.preload!=='auto'){v.preload='auto';v.load();} var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
-  else { v.pause(); }
-});},{threshold:0.35});
-io.observe(v);})();</script>
 </body>
 </html>
