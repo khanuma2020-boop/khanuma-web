@@ -320,4 +320,64 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://khanuma.ge/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/"/>
   </url>
+  <url>
+    <loc>https://khanuma.ge/menu.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/menu.html"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/ka/menu.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/menu.html"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/en/menu.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/menu.html"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/gruzinskiy-restoran-v-tbilisi.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/gruzinskiy-restoran-v-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/qartuli-restorani-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/georgian-restaurant-in-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/gruzinskiy-restoran-v-tbilisi.html"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/ka/qartuli-restorani-tbilisi.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/gruzinskiy-restoran-v-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/qartuli-restorani-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/georgian-restaurant-in-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/gruzinskiy-restoran-v-tbilisi.html"/>
+  </url>
+  <url>
+    <loc>https://khanuma.ge/en/georgian-restaurant-in-tbilisi.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://khanuma.ge/gruzinskiy-restoran-v-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://khanuma.ge/ka/qartuli-restorani-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khanuma.ge/en/georgian-restaurant-in-tbilisi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khanuma.ge/gruzinskiy-restoran-v-tbilisi.html"/>
+  </url>
 </urlset>
