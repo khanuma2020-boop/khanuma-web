@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
 
+# служебное: словари языков и защита адресов почты Cloudflare
+Disallow: /i18n/
+Disallow: /cdn-cgi/
+# точка приёма заявок на бронь — в поиске ей делать нечего
+Disallow: /api/
+
 Sitemap: https://khanuma.ge/sitemap.xml
